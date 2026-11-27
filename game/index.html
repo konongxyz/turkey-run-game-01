@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Gobble Dash — 900m Turkey Escape</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #2b1a12;
+    height: 100%;
+    overflow: hidden;
+    font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+  }
+  #wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+  }
+  canvas {
+    display: block;
+    width: min(100vw, 177.78vh);
+    height: min(100vh, 56.25vw);
+    background: #f7c873;
+    image-rendering: auto;
+    cursor: pointer;
+  }
+  #hint {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 6px;
+    text-align: center;
+    color: #f3ddba;
+    font-size: 12px;
+    letter-spacing: 0.04em;
+    pointer-events: none;
+    opacity: 0.75;
+  }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="960" height="540"></canvas></div>
+<div id="hint">Gobble Dash — Up / Space: jump &nbsp;·&nbsp; Down: duck &amp; hide &nbsp;·&nbsp; Shift: dash &nbsp;·&nbsp; P: pause &nbsp;·&nbsp; M: mute &nbsp;·&nbsp; click: jump / buttons</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
